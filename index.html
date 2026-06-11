@@ -123,6 +123,15 @@
             background: #2980b9;
         }
 
+        .mi-imagen {
+            max-width: 200px;
+            border-radius: 50%;
+            border: 4px solid #3498db;
+            margin: 1rem auto;
+            display: block;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
         @media (max-width: 768px) {
             .container {
                 padding: 1rem;
@@ -136,6 +145,8 @@
 <body>
     <div class="container">
         <header>
+            <!-- Punto 9: Imagen agregada aquí -->
+            <img src="img/git-logo.jpg" alt="Logo de Git" class="mi-imagen" onerror="this.src='https://via.placeholder.com/200?text=Imagen+no+encontrada'">
             <h1>Santiago García</h1>
             <p class="tagline">Desarrollador Web Frontend | React & Next.js</p>
             <a href="#" class="btn">Ver proyectos</a>
