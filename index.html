@@ -1,9 +1,185 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>git.santy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago García | Desarrollador Frontend</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #3498db;
+            font-weight: 500;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .skill {
+            background: #3498db;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 10px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .project h3 {
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #2c3e50;
+            color: white;
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Hola soy santiago </h1>
+    <div class="container">
+        <header>
+            <h1>Santiago García</h1>
+            <p class="tagline">Desarrollador Web Frontend | React & Next.js</p>
+            <a href="#" class="btn">Ver proyectos</a>
+        </header>
+
+        <div class="card">
+            <h2>Sobre mí</h2>
+            <p>Apasionado por el desarrollo web y las interfaces modernas. Actualmente me especializo en Frontend con React y Next.js, buscando siempre código limpio y experiencias de usuario increíbles. Este es mi primer repositorio con Git, ¡y estoy emocionado por compartir mi progreso!</p>
+        </div>
+
+        <div class="card">
+            <h2>Habilidades</h2>
+            <div class="skills">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">React</span>
+                <span class="skill">Next.js</span>
+                <span class="skill">Git & GitHub</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Proyectos destacados</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Portfolio personal</h3>
+                    <p>Sitio web responsive con animaciones y diseño moderno. Construido con HTML, CSS y JavaScript.</p>
+                </div>
+                <div class="project">
+                    <h3>Aplicación de tareas</h3>
+                    <p>CRUD completo con React y localStorage. Perfecto para organizar el día a día.</p>
+                </div>
+                <div class="project">
+                    <h3>Landing page</h3>
+                    <p>Diseño atractivo con CSS Grid y Flexbox, optimizado para SEO y rendimiento.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Santiago García - Desarrollador Frontend</p>
+            <p>📧 garciavallecillasantiago@ejemplo.com | 🌐 github.com/santiago-dev</p>
+        </footer>
+    </div>
 </body>
 </html>
